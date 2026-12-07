@@ -44,8 +44,11 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/188cba1a-fe54-4549-a6e5-3bb6b8d7b120)
 
 ## Output
-<img width="1272" height="920" alt="Screenshot 2026-12-05 203039" src="https://github.com/user-attachments/assets/60d2b286-e0ca-4a93-9b0f-5c8159d089ad" />
-<img width="1020" height="413" alt="Screenshot 2026-12-05 203052" src="https://github.com/user-attachments/assets/b7f76cda-c5df-407d-b882-90125e1e3a25" />
+<img width="993" height="443" alt="EMPD ex2" src="https://github.com/user-attachments/assets/fc1b5d74-405e-4177-9986-c31aafa3a855" />
+<img width="1159" height="810" alt="EMPD EX-2" src="https://github.com/user-attachments/assets/438d6bcb-6667-4b0b-bc62-1c3ba47ec7c2" />
+<img width="1034" height="430" alt="{236A4913-FCE1-4269-8E31-8857B15ABFF4}" src="https://github.com/user-attachments/assets/c7988ed0-d77d-4650-9a03-edb0b6bfa03a" />
+<img width="1158" height="671" alt="Screenshot 2026-12-07 214238" src="https://github.com/user-attachments/assets/49a79ce3-a9d7-40ec-87b7-4932eb3f07ea" />
+<img width="946" height="640" alt="{109694E7-716B-41FA-BDFF-E7BEE279EF8F}" src="https://github.com/user-attachments/assets/57cfef2f-237b-4c3a-a201-e6053b2132d8" />
 
 
 ### Name: Dakshinya sri.M
